@@ -1,0 +1,21 @@
+{
+  "name": "skill-guru-foundation",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel intex.html --no-cache",
+    "dev": "parcel intex.html --no-cache",
+    "build": "parcel build intex.html --no-cache",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
